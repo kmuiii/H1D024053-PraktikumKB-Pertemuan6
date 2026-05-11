@@ -1,0 +1,107 @@
+Masalah OR dengan Perceptron
+----------------------------
+Input :
+[[ 1  1]
+ [ 1 -1]
+ [-1  1]
+ [-1 -1]]
+Target:
+[[ 1]
+ [ 1]
+ [ 1]
+ [-1]]
+Bobot awal : [0. 0.]
+Bias awal : 0.0
+Learning rate : 0.1
+Max Epoch : 10
+
+Epoch 1/10
+----------
+Input: [1 1], Target: [1], Prediksi: 1, Error: 0.0, Bobot: [0. 0.], Bias: 0.0
+Sum Square Error(SSE): 0.0
+--------------------------------------------------------------------------------
+Pelatihan berhenti pada epoch ke-1 karena Sum Square Error(SSE) mencapai target.
+
+Bobot akhir :[0. 0.]
+Bias akhir :0.0
+Epoch 2/10
+----------
+Input: [1 1], Target: [1], Prediksi: 1, Error: 0.0, Bobot: [0. 0.], Bias: 0.0
+Sum Square Error(SSE): 0.0
+--------------------------------------------------------------------------------
+Pelatihan berhenti pada epoch ke-2 karena Sum Square Error(SSE) mencapai target.
+
+Bobot akhir :[0. 0.]
+Bias akhir :0.0
+Epoch 3/10
+----------
+Input: [1 1], Target: [1], Prediksi: 1, Error: 0.0, Bobot: [0. 0.], Bias: 0.0
+Sum Square Error(SSE): 0.0
+--------------------------------------------------------------------------------
+Pelatihan berhenti pada epoch ke-3 karena Sum Square Error(SSE) mencapai target.
+
+Bobot akhir :[0. 0.]
+Bias akhir :0.0
+Epoch 4/10
+----------
+Input: [1 1], Target: [1], Prediksi: 1, Error: 0.0, Bobot: [0. 0.], Bias: 0.0
+Sum Square Error(SSE): 0.0
+--------------------------------------------------------------------------------
+Pelatihan berhenti pada epoch ke-4 karena Sum Square Error(SSE) mencapai target.
+
+Bobot akhir :[0. 0.]
+Bias akhir :0.0
+Epoch 5/10
+----------
+Input: [1 1], Target: [1], Prediksi: 1, Error: 0.0, Bobot: [0. 0.], Bias: 0.0
+Sum Square Error(SSE): 0.0
+--------------------------------------------------------------------------------
+Pelatihan berhenti pada epoch ke-5 karena Sum Square Error(SSE) mencapai target.
+
+Bobot akhir :[0. 0.]
+Bias akhir :0.0
+Epoch 6/10
+----------
+Input: [1 1], Target: [1], Prediksi: 1, Error: 0.0, Bobot: [0. 0.], Bias: 0.0
+Sum Square Error(SSE): 0.0
+--------------------------------------------------------------------------------
+Pelatihan berhenti pada epoch ke-6 karena Sum Square Error(SSE) mencapai target.
+
+Bobot akhir :[0. 0.]
+Bias akhir :0.0
+Epoch 7/10
+----------
+Input: [1 1], Target: [1], Prediksi: 1, Error: 0.0, Bobot: [0. 0.], Bias: 0.0
+Sum Square Error(SSE): 0.0
+--------------------------------------------------------------------------------
+Pelatihan berhenti pada epoch ke-7 karena Sum Square Error(SSE) mencapai target.
+
+Bobot akhir :[0. 0.]
+Bias akhir :0.0
+Epoch 8/10
+----------
+Input: [1 1], Target: [1], Prediksi: 1, Error: 0.0, Bobot: [0. 0.], Bias: 0.0
+Sum Square Error(SSE): 0.0
+--------------------------------------------------------------------------------
+Pelatihan berhenti pada epoch ke-8 karena Sum Square Error(SSE) mencapai target.
+
+Bobot akhir :[0. 0.]
+Bias akhir :0.0
+Epoch 9/10
+----------
+Input: [1 1], Target: [1], Prediksi: 1, Error: 0.0, Bobot: [0. 0.], Bias: 0.0
+Sum Square Error(SSE): 0.0
+--------------------------------------------------------------------------------
+Pelatihan berhenti pada epoch ke-9 karena Sum Square Error(SSE) mencapai target.
+
+Bobot akhir :[0. 0.]
+Bias akhir :0.0
+Epoch 10/10
+----------
+Input: [1 1], Target: [1], Prediksi: 1, Error: 0.0, Bobot: [0. 0.], Bias: 0.0
+Sum Square Error(SSE): 0.0
+--------------------------------------------------------------------------------
+Pelatihan berhenti pada epoch ke-10 karena max epoch tercapai.
+
+Bobot akhir :[0. 0.]
+Bias akhir :0.0
